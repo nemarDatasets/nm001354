@@ -1,0 +1,30 @@
+{
+  "Name": "Behavioral and neurophysiological data of the paper Missing what's right under your nose: Failed appetitive and aversive audio-olfactory conditioning in humans by Menger et al. (2025)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Nick Menger",
+    "Boris Kotchoubey",
+    "Kathrin Ohla",
+    "Yuri Pavlov"
+  ],
+  "Acknowledgements": "Supported by the Else-Kröner-Fresenius Stiftung. Olfactory stimulus preparation supported by Simone Liebscher at the Schenke-Layland lab in Tübingen.",
+  "HowToAcknowledge": "Please cite Menger, Kotchoubey, Ohla, & Pavlov (2025, International Journal of Psychophysiology, 215, 113205, https://doi.org/10.1016/j.ijpsycho.2025.113205) and the G-Node GIN data repository (https://doi.gin.g-node.org/10.12751/g-node.h77etj, DOI: 10.12751/g-node.h77etj).",
+  "EthicsApprovals": [
+    "All participants provided informed consent prior to their involvement. The study adhered to the revised Declaration of Helsinki and received approval from the ethics board of the Medical Faculty at Eberhard Karls University of Tübingen."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.gin.g-node.org/10.12751/g-node.h77etj",
+    "https://doi.org/10.1016/j.ijpsycho.2025.113205",
+    "https://osf.io/2hkz4/"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.12751/g-node.h77etj",
+      "URL": "https://doi.gin.g-node.org/10.12751/g-node.h77etj",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0"
+}

@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial unified BIDS-EEG release of Experiments 1-3 (sub-0001..sub-0078, 78 participants, 237.609477 h 1000 Hz Brain Products actiCHamp EEG + peripheral physiology) from GIN 10.12751/g-node.h77etj (CC-BY-4.0), with UTF-8 BOM cleanup, task-Conditioning_events.json levels, sourcedata/beh CSV tables, verbatim Tübingen ethics approval, and derivatives/neuralreport QC.

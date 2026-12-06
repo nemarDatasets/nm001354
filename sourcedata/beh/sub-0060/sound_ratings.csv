@@ -1,0 +1,4 @@
+subject,sound_pleas,sound_pleas_rt,sound_inten,sound_inten_rt,sound_name,moment
+60,0,2.72001156176248,89,2.87593285585808,EFilterASSR.wav,0
+60,0,1.33942364894119,93,2.17168797063005,UFilterASSRFade.wav,0
+60,0,1.46357017513492,93,2.33790511696679,AFilterASSR.wav,0

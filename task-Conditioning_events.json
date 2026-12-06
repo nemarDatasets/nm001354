@@ -1,0 +1,49 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to the first stored sample",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds (0.0 indicates an impulse trigger)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Experimental stimulus, rating, or hardware marker category",
+    "Levels": {
+      "CS+appetitive": "Onset of 5-second auditory vowel conditioned stimulus paired with pleasant odorant (trigger 128).",
+      "CS+aversive": "Onset of 5-second auditory vowel conditioned stimulus paired with aversive butyric acid odor (trigger 112).",
+      "CS-": "Onset of 5-second neutral auditory vowel conditioned stimulus paired with odorless mineral oil (trigger 96).",
+      "End_block": "End of a conditioning block (trigger 48).",
+      "End_experiment": "End of the experimental session (trigger 168).",
+      "Fixation_cross": "Presentation of central fixation cross on screen at trial start (trigger 80).",
+      "Intensity_VAS:": "Onset of visual analogue scale (0 to 100) for odor intensity rating (trigger 144).",
+      "LPT_reset_IGNORE": "Parallel port reset marker (trigger 252; ignore in analysis).",
+      "No_startle": "Marker indicating no acoustic startle probe occurred on this trial (trigger 160; 80% of trials in Experiments 1 & 3).",
+      "Pleasantness_VAS": "Onset of visual analogue scale (-50 to +50) for odor pleasantness rating (trigger 192).",
+      "Spiro_output_IGNORE": "Auxiliary Spir-O nasal respiration sensor trigger recoded into US+/US- triggers 3, 4, and 5 (trigger 1; ignore in ERP analysis).",
+      "Start_block": "Start of one of the 10 conditioning blocks (trigger 32).",
+      "Start_experiment": "Start of the experimental session (trigger 16).",
+      "Start_recording_IGNORE": "Initial acquisition boundary marker (trigger 99999).",
+      "Start_trial": "Trial start marker (trigger 64).",
+      "Startle": "Onset of 50 ms 95 dB white-noise acoustic startle probe (trigger 176; 20% of trials in Experiments 1 & 3).",
+      "US+appetitive": "Opening of olfactometer valve delivering 500 ms pleasant odorant synchronized with inhalation (trigger 3).",
+      "US+aversive": "Opening of olfactometer valve delivering 500 ms aversive butyric acid odorant synchronized with inhalation (trigger 4).",
+      "US-": "Opening of olfactometer valve delivering 500 ms odorless mineral oil control synchronized with inhalation (trigger 5).",
+      "Unknown1_IGNORE": "Hardware/auxiliary event marker 'Unknown1_IGNORE' recorded in BrainVision marker stream (ignore if suffixed _IGNORE).",
+      "Unknown2_IGNORE": "Hardware/auxiliary event marker 'Unknown2_IGNORE' recorded in BrainVision marker stream (ignore if suffixed _IGNORE).",
+      "Unknown3_IGNORE": "Hardware/auxiliary event marker 'Unknown3_IGNORE' recorded in BrainVision marker stream (ignore if suffixed _IGNORE).",
+      "Unknown4_IGNORE": "Hardware/auxiliary event marker 'Unknown4_IGNORE' recorded in BrainVision marker stream (ignore if suffixed _IGNORE).",
+      "Unknown5_IGNORE": "Hardware/auxiliary event marker 'Unknown5_IGNORE' recorded in BrainVision marker stream (ignore if suffixed _IGNORE).",
+      "Unknown6_IGNORE": "Hardware/auxiliary event marker 'Unknown6_IGNORE' recorded in BrainVision marker stream (ignore if suffixed _IGNORE).",
+      "Unknown7_IGNORE": "Hardware/auxiliary event marker 'Unknown7_IGNORE' recorded in BrainVision marker stream (ignore if suffixed _IGNORE).",
+      "Unknown8_IGNORE": "Hardware/auxiliary event marker 'Unknown8_IGNORE' recorded in BrainVision marker stream (ignore if suffixed _IGNORE).",
+      "Unknown_IGNORE": "Hardware/auxiliary event marker 'Unknown_IGNORE' recorded in BrainVision marker stream (ignore if suffixed _IGNORE)."
+    }
+  },
+  "value": {
+    "Description": "Integer trigger code recorded on the Brain Products actiCHamp trigger bus"
+  },
+  "sample": {
+    "Description": "Zero-indexed sample offset at 1000.0 Hz"
+  }
+}

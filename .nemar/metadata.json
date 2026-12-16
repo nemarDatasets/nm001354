@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Behavioral and neurophysiological data of the paper Missing what's right under your nose: Failed appetitive and aversive audio-olfactory conditioning in humans by Menger et al. (2025)",
-  "description": "This dataset contains EEG and peripheral physiological recordings from three experiments (78 participants) testing appetitive and aversive audio-olfactory conditioning in humans. German vowel sounds were paired with pleasant, aversive, or neutral odorants delivered by an olfactometer, and acoustic startle probes were included in some trials. Participants also gave pleasantness and intensity ratings. The data accompany a report of failed audio-olfactory conditioning.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp amplifier using 63 scalp channels, plus peripheral channels (GSR, ECG, PPG, respiration, startle-related EMG). Each session had 300 trials in 10 blocks. Each trial paired a 5 s vowel sound (CS+ appetitive, CS+ aversive, or CS-) with a 500 ms binasal olfactometer delivery of pleasant odorants, butyric acid, or mineral oil. Visual analogue scale ratings followed, and 20% of trials in Experiments 1 and 3 included a 95 dB acoustic startle probe.",
+  "description": "EEG and peripheral physiological recordings from three audio-olfactory conditioning experiments (78 participants) testing appetitive and aversive conditioning in humans. Vowel sounds were paired with pleasant, aversive, or neutral odors delivered by an olfactometer, with trial-wise pleasantness and intensity ratings and, in some trials, acoustic startle probes. The dataset accompanies a report of failed audio-olfactory conditioning.",
+  "methods_description": "63-channel EEG was recorded at 1000 Hz with a Brain Products actiCHamp system, together with peripheral physiological channels (GSR, ECG, PPG, respiration, startle EMG). Each session comprised 300 trials in 10 blocks. Each trial paired a 5 s vowel sound (CS+ appetitive, CS+ aversive, CS-) with a 500 ms binasal olfactometer odor delivery (isoamyl acetate, orange or lemon oil, butyric acid, or mineral oil). Experiments 1 and 3 used a 41.5 Hz modulation for the auditory steady-state response, and 20% of their trials included a 95 dB startle probe.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,16 +54,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D003214"
     },
     {
+      "term": "olfaction"
+    },
+    {
       "term": "auditory steady-state response"
     },
     {
-      "term": "acoustic startle"
-    },
-    {
-      "term": "Smell",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
+      "term": "startle reflex"
     }
   ],
   "related_identifiers": [
@@ -109,7 +106,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "96e7f6852bdf408fb06b0916eaf3c8f73a9c85efb3b896adaed2a3f7857410d3"
+  "source_hash": "dbc80b2ab0bcf3302674e9200e60b26290426285094aef4fdebaec7a50b6707f"
 }
